@@ -1,0 +1,14 @@
+
+fastapi
+uvicorn[standard]
+pydantic-settings
+pymongo
+qdrant-client
+ollama
+pypdf
+python-multipart
+numpy==1.26.4
+torch==2.2.2
+transformers==4.57.0
+sentence-transformers==3.4.1
+langgraph
